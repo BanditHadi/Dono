@@ -1,0 +1,26 @@
+{
+  "api_key": "zx_0f83a80160033e4bab7e8e97243593011807",
+  "reymit_token": "",
+  "platform": "sibmo",
+  "host": "127.0.0.1",
+  "port": 8765,
+  "poll_interval": 5,
+  "open_browser": false,
+  "settings": {
+    "maxNormal": 5,
+    "scale": 0.0,
+    "labelScale": 3.0,
+    "fontPx": 0.0,
+    "revealDelay": 10.0,
+    "speed": 1.0,
+    "bottom": 6.0,
+    "margin": 40.0,
+    "poll": 10.0,
+    "frozen": false,
+    "grass": true,
+    "grassHeight": 14,
+    "grassY": 0,
+    "grassColor": "#4a9a3a",
+    "platform": "sibmo"
+  }
+}
